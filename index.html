@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Traver - Travel Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        line-height: 1.6;
+        background-color: #fff;
+        color: #333;
+    }
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 8%;
+        background: #fff;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    header h1 {
+        color: #ff6600;
+        font-weight: 700;
+    }
+    nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #333;
+        font-weight: 500;
+    }
+    .btn {
+        background: #ff6600;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 500;
+    }
+    .btn-dark {
+        background: #333;
+    }
+    .hero {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 50px 8%;
+        align-items: center;
+        gap: 20px;
+    }
+    .hero-text {
+        flex: 1;
+        min-width: 300px;
+    }
+    .hero-text h2 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+    }
+    .hero-images {
+        flex: 1;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    .hero-images img {
+        width: 100%;
+        border-radius: 15px;
+        object-fit: cover;
+        height: 150px;
+    }
+    .section {
+        padding: 50px 8%;
+        text-align: center;
+    }
+    .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-top: 30px;
+    }
+    .feature {
+        padding: 20px;
+        border: 1px solid #eee;
+        border-radius: 10px;
+        background: #fff;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .destinations {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin-top: 30px;
+    }
+    .destination {
+        border: 1px solid #eee;
+        border-radius: 10px;
+        overflow: hidden;
+        text-align: left;
+        background: #fff;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .destination img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+    .destination-info {
+        padding: 15px;
+    }
+    .destination-info h4 {
+        margin: 0 0 5px;
+    }
+    footer {
+        background: #f8f8f8;
+        padding: 30px 8%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <h1>Traver</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Destinations</a>
+            <a href="#">Tours</a>
+            <a href="#">Blog</a>
+        </nav>
+        <div>
+            <a href="#" class="btn">Sign Up</a>
+            <a href="#" class="btn btn-dark">Login</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Discover The Best Destinations In The World</h2>
+            <p>Let’s find your dream destinations here. We will recommend you a beautiful place and a cheap trip with your beloved family.</p>
+            <a href="#" class="btn">Get Started</a>
+        </div>
+        <div class="hero-images">
+            <img src="https://picsum.photos/id/1015/300/200" alt="">
+            <img src="https://picsum.photos/id/1018/300/200" alt="">
+            <img src="https://picsum.photos/id/1025/300/200" alt="">
+            <img src="https://picsum.photos/id/1031/300/200" alt="">
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Best Features For You</h2>
+        <div class="features">
+            <div class="feature">Lots of Choices</div>
+            <div class="feature">Best Tour Guide</div>
+            <div class="feature">Easy Booking</div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Top Destinations</h2>
+        <div class="destinations">
+            <div class="destination">
+                <img src="https://picsum.photos/id/1000/400/300" alt="">
+                <div class="destination-info">
+                    <h4>Karangan Beach</h4>
+                    <p>$200</p>
+                </div>
+            </div>
+            <div class="destination">
+                <img src="https://picsum.photos/id/1001/400/300" alt="">
+                <div class="destination-info">
+                    <h4>Kepunuh Beach</h4>
+                    <p>$250</p>
+                </div>
+            </div>
+            <div class="destination">
+                <img src="https://picsum.photos/id/1002/400/300" alt="">
+                <div class="destination-info">
+                    <h4>Kucubung Beach</h4>
+                    <p>$350</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <h3>About</h3>
+            <p>About Us<br>Features<br>Careers</p>
+        </div>
+        <div>
+            <h3>Company</h3>
+            <p>Our Team<br>Partner with Us<br>Blog</p>
+        </div>
+        <div>
+            <h3>Support</h3>
+            <p>Account<br>Contact Us<br>FAQ</p>
+        </div>
+    </footer>
+</body>
+</html>
